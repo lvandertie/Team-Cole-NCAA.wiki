@@ -20,11 +20,11 @@ Approach 1: Manual Versioning
 * Make copies of projects into folders that are date-titled whenever a significant change is made
 * Have to coordinate so only one person is working on project at a time
 Approach 2: Version Control Systems
-* •	Requires less self-discipline as it automates some steps
-* •	What to put/not put in Version Control Systems:
-* * File comparison is optimized for plain text (i.e. source code)
-* * Raw data shouldn’t change, therefore no version control needed
-* * Results should be able to be generated from software
-* *	Can be kept if small and want to compare across versions
-* *	Benchmark for size limit is around 100 MB
-* *	Watch for sharing sensitive data
+* 	Requires less self-discipline as it automates some steps
+* 	What to put/not put in Version Control Systems:
+*  File comparison is optimized for plain text (i.e. source code)
+*  Raw data shouldn’t change, therefore no version control needed
+*  Results should be able to be generated from software
+* 	Can be kept if small and want to compare across versions
+* 	Benchmark for size limit is around 100 MB
+* 	Watch for sharing sensitive data
