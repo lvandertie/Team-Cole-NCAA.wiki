@@ -1,6 +1,3 @@
-Google Search:
-https://www.google.com/search?q=how+to+use+github&rlz=1C1CHBF_enUS724US724&oq=how+to+use+github&aqs=chrome..69i57j0l5.2169j0j1&sourceid=chrome&ie=UTF-8 
-
 Datacamp Version Control Reading:
 https://www.datacamp.com/community/blog/version-control-data-science
 
@@ -19,15 +16,15 @@ a.	Write log messages that explain any changes, size and content of individual c
 5.	Store each project in a folder that is mirrored off the working machine
 a.	Use a system such as Dropbox or a remote repository such as GitHub
 Approach 1: Manual Versioning
-•	Create a file title “CHANGELOG.txt” under a documentation folder to make dated notes about changes to the project
-•	Make copies of projects into folders that are date-titled whenever a significant change is made
-•	Have to coordinate so only one person is working on project at a time
+* Create a file title “CHANGELOG.txt” under a documentation folder to make dated notes about changes to the project
+* Make copies of projects into folders that are date-titled whenever a significant change is made
+* Have to coordinate so only one person is working on project at a time
 Approach 2: Version Control Systems
-•	Requires less self-discipline as it automates some steps
-•	What to put/not put in Version Control Systems:
-o	File comparison is optimized for plain text (i.e. source code)
-o	Raw data shouldn’t change, therefore no version control needed
-o	Results should be able to be generated from software
-	Can be kept if small and want to compare across versions
-o	Benchmark for size limit is around 100 MB
-o	Watch for sharing sensitive data
+* •	Requires less self-discipline as it automates some steps
+* •	What to put/not put in Version Control Systems:
+* * File comparison is optimized for plain text (i.e. source code)
+* * Raw data shouldn’t change, therefore no version control needed
+* * Results should be able to be generated from software
+* *	Can be kept if small and want to compare across versions
+* *	Benchmark for size limit is around 100 MB
+* *	Watch for sharing sensitive data
