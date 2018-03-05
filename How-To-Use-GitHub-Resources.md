@@ -1,4 +1,7 @@
-Datacamp Version Control Reading:
+10 minute intro to GitHub: https://guides.github.com/activities/hello-world/
+
+
+Datacamp Version Control Reading (Summary Below):
 https://www.datacamp.com/community/blog/version-control-data-science
 
 Summary:
